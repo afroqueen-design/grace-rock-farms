@@ -16,46 +16,11 @@ export default function Footer() {
           <div>
             <h2 className="mb-4 font-semibold">Quick Links</h2>
             <ul className="space-y-2 text-sm">
-              <li>
-                <Link
-                  href="/"
-                  className="text-gray-400 transition hover:text-[#39B54A]"
-                >
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/products"
-                  className="text-gray-400 transition hover:text-[#39B54A]"
-                >
-                  Products
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/about"
-                  className="text-gray-400 transition hover:text-[#39B54A]"
-                >
-                  About
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/training"
-                  className="text-gray-400 transition hover:text-[#39B54A]"
-                >
-                  Training
-                </Link>
-              </li>
-              <li>
-                <Link
-                  href="/contact"
-                  className="text-gray-400 transition hover:text-[#39B54A]"
-                >
-                  Contact
-                </Link>
-              </li>
+              <li><Link href="/" className="text-gray-400 transition hover:text-[#39B54A]">Home</Link></li>
+              <li><Link href="/products" className="text-gray-400 transition hover:text-[#39B54A]">Products</Link></li>
+              <li><Link href="/about" className="text-gray-400 transition hover:text-[#39B54A]">About</Link></li>
+              <li><Link href="/training" className="text-gray-400 transition hover:text-[#39B54A]">Training</Link></li>
+              <li><Link href="/contact" className="text-gray-400 transition hover:text-[#39B54A]">Contact</Link></li>
             </ul>
           </div>
 
@@ -64,57 +29,27 @@ export default function Footer() {
             <ul className="space-y-3 text-sm text-gray-400">
               {contactDetails.phones.map((phone) => (
                 <li key={phone.label}>
-                  <a
-                    href={phone.href}
-                    className="transition hover:text-[#39B54A]"
-                  >
+                  <a href={phone.href} className="transition hover:text-[#39B54A]">
                     {phone.label}
                   </a>
                 </li>
               ))}
-              <li>
-                <a
-                  href={contactDetails.email.href}
-                  className="transition hover:text-[#39B54A]"
-                >
-                  {contactDetails.email.label}
-                </a>
-              </li>
-              <li>
-                <a
-                  href={contactDetails.mapsUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="transition hover:text-[#39B54A]"
-                >
-                  {contactDetails.location.join(", ")}
-                </a>
-              </li>
+              <li><a href={contactDetails.email.href} className="transition hover:text-[#39B54A]">{contactDetails.email.label}</a></li>
+              <li><a href={contactDetails.mapsUrl} target="_blank" rel="noreferrer" className="transition hover:text-[#39B54A]">{contactDetails.location.join(", ")}</a></li>
             </ul>
           </div>
 
           <div>
-            <h2 className="mb-4 font-semibold">WhatsApp</h2>
-            <div className="flex flex-col gap-3">
-              {contactDetails.phones.map((phone) => (
-                <a
-                  key={phone.whatsapp}
-                  href={`${phone.whatsapp}?text=${encodeURIComponent(
-                    "Hello Grace Rock Farms, I would like to make an enquiry.",
-                  )}`}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="rounded-lg border border-gray-700 px-4 py-3 text-center text-sm font-semibold text-gray-300 transition hover:border-[#39B54A] hover:text-[#39B54A]"
-                >
-                  WhatsApp {phone.label}
-                </a>
-              ))}
-            </div>
+            <h2 className="mb-4 font-semibold">Explore Our Products</h2>
+            <p className="mb-4 text-sm leading-relaxed text-gray-400">Find quality planting material for your next growing season.</p>
+            <Link href="/products" className="inline-flex items-center justify-center rounded-lg bg-[#39B54A] px-6 py-3 text-sm font-bold text-[#1E1E1E] transition hover:bg-[#55C765] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#39B54A]">
+              Grow With Grace
+            </Link>
           </div>
         </div>
 
         <div className="mt-8 border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
-          (C) 2026 Grace Rock Farms. All rights reserved.
+          © 2026 Grace Rock Farms. All rights reserved.
         </div>
       </div>
     </footer>

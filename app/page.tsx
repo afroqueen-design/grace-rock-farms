@@ -1,4 +1,5 @@
 import WhyGraceRock from "../components/WhyGraceRock";
+import PartnersStrip from "../components/PartnersStrip";
 import CategoryCards from "../components/CategoryCards";
 import FeaturedProducts from "../components/FeaturedProducts";
 import HeroCarousel from "../components/HeroCarousel";
@@ -17,6 +18,7 @@ export default function Home() {
       <FeaturedProducts />
       <CategoryCards />
       <WhyGraceRock />
+      <PartnersStrip />
       <TrainingEvents />
       <ContactCTA />
       <Footer />
