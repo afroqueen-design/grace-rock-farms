@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Analytics } from "@vercel/analytics/next";
 import { Geist, Geist_Mono } from "next/font/google";
 import AssistantWidget from "../components/ai-assistant/AssistantWidget";
 import FloatingWhatsApp from "../components/FloatingWhatsApp";
@@ -34,6 +35,7 @@ export default function RootLayout({
         {children}
         <AssistantWidget />
         <FloatingWhatsApp />
+        <Analytics />
       </body>
     </html>
   );
